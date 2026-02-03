@@ -1,0 +1,8 @@
+[package]
+name = "utcdatetime"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+license-file = "LICENSE"
+readme = "readme.md"
+authors = ["SaitoAtsushi <maldikulo@gmail.com>"]
